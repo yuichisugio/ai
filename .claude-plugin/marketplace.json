@@ -13,7 +13,7 @@
 			"name": "sugio-plugin",
 			"description": "A plugin to use for Sugio's work",
 			"source": "./plugins/sugio-plugin",
-			"version": "1.0.29",
+			"version": "1.0.30",
 			"author": {
 				"name": "sugio",
 				"email": "sugio@example.com"
